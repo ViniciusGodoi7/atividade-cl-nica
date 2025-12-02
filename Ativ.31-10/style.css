@@ -1,0 +1,121 @@
+/* NOVO DESIGN TOTALMENTE DIFERENTE */
+body {
+  margin: 0;
+  font-family: "Montserrat", sans-serif;
+  background: #0d0d0d;
+  color: #f2f2f2;
+}
+
+header {
+  background: #111827;
+  padding: 35px;
+  text-align: center;
+  border-bottom: 4px solid #6ee7b7;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.6em;
+  color: #6ee7b7;
+  letter-spacing: 2px;
+}
+
+header p {
+  margin-top: 8px;
+  font-size: 1.1em;
+  color: #d1fae5;
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  margin: 40px 0;
+}
+
+.consultas {
+  width: 90%;
+  max-width: 900px;
+  background: #1f2937;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.6);
+}
+
+h2 {
+  font-size: 1.8em;
+  border-left: 6px solid #6ee7b7;
+  padding-left: 12px;
+  color: #6ee7b7;
+  margin-bottom: 20px;
+}
+
+.busca {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background: #111827;
+  color: #e5e7eb;
+  outline: none;
+  transition: .2s;
+}
+
+input:focus {
+  box-shadow: 0 0 8px #6ee7b7;
+}
+
+button {
+  background: #6ee7b7;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  color: #064e3b;
+  transition: .3s;
+}
+
+button:hover {
+  background: #34d399;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+th {
+  background: #064e3b;
+  padding: 14px;
+  text-align: left;
+  color: #d1fae5;
+}
+
+td {
+  padding: 14px;
+  border-bottom: 1px solid #374151;
+}
+
+tr:nth-child(even) {
+  background: #111827;
+}
+
+tr:hover {
+  background: #0f172a;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #111827;
+  border-top: 4px solid #6ee7b7;
+  margin-top: 40px;
+  color: #a7f3d0;
+}
